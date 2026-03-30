@@ -1,0 +1,20 @@
+<div class="checkout-container">
+  <app-ticket-item-component
+    (onCancelado)="tratarCancelamento()"
+    [(quantIngressos)]="qtd">
+  </app-ticket-item-component>
+
+  <div class="summary-card" [class.cancelled]="mensagemStatus().includes('cancelamento')">
+    <div class="status-badge">
+      <span class="dot"></span>
+      <p>{{ mensagemStatus() }}</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="total-section">
+      <span class="total-label">Total da Compra</span>
+      <h3 class="total-value">{{ total() | currency:'BRL' }}</h3>
+    </div>
+  </div>
+</div>

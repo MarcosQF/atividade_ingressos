@@ -1,0 +1,96 @@
+:host {
+  display: block;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.ticket-card {
+  max-width: 400px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: 1px solid #eee;
+}
+
+/* Contador de Ingressos */
+.ticket-counter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.label {
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.count {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+/* Botões Base */
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.btn-secondary {
+  background-color: #f0f2f5;
+  color: #333;
+  width: 40px;
+}
+
+.btn-secondary:hover {
+  background-color: #e4e6e9;
+}
+
+.btn-danger {
+  background-color: #ff4d4f;
+  color: white;
+  width: 100%;
+}
+
+.btn-danger:hover {
+  background-color: #ff7875;
+  box-shadow: 0 2px 8px rgba(255, 77, 79, 0.3);
+}
+
+/* Input de Cupom */
+.coupon-section {
+  border-top: 1px solid #eee;
+  padding-top: 16px;
+}
+
+.coupon-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e1e4e8;
+  border-radius: 8px;
+  box-sizing: border-box; /* Garante que o padding não quebre a largura */
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.coupon-input:focus {
+  border-color: #007bff;
+  background-color: #f8fbff;
+}
+
+.coupon-input::placeholder {
+  color: #a0a0a0;
+}

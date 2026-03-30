@@ -1,0 +1,84 @@
+.checkout-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 40px 20px;
+  background-color: #f4f7f9;
+  min-height: 100vh;
+}
+
+/* Card de Resumo */
+.summary-card {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  border-left: 5px solid #007bff; /* Azul padrão */
+  transition: all 0.3s ease;
+}
+
+/* Estilo especial quando cancelado */
+.summary-card.cancelled {
+  border-left-color: #ff4d4f;
+  background-color: #fff1f0;
+}
+
+/* Badge de Status */
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.status-badge p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #595959;
+  font-weight: 500;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background-color: #52c41a; /* Verde ativo */
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.cancelled .dot {
+  background-color: #ff4d4f;
+}
+
+/* Divisor Estilizado */
+.divider {
+  height: 1px;
+  background: linear-gradient(to right, #eee, transparent);
+  margin: 15px 0;
+}
+
+/* Seção de Total */
+.total-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.total-label {
+  color: #8c8c8c;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.total-value {
+  margin: 0;
+  color: #1a1a1a;
+  font-size: 1.8rem;
+  font-weight: 800;
+  font-family: 'Courier New', Courier, monospace; /* Dá um ar de 'recibo' */
+}

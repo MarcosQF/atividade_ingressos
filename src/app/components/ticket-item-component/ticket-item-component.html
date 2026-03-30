@@ -1,0 +1,23 @@
+<div class="ticket-card">
+  <div class="ticket-counter">
+    <span class="label">Ingressos: <span class="count">{{quantIngressos()}}</span></span>
+    <div class="button-group">
+      <button class="btn btn-secondary" (click)="decrement()">-</button>
+      <button class="btn btn-secondary" (click)="increment()">+</button>
+    </div>
+  </div>
+
+  <button class="btn btn-danger" (click)="cancelar()">Solicitar Cancelamento</button>
+
+  <div class="coupon-section">
+    <input
+      type="text"
+      #cupomInput
+      (keydown.enter)="aplicarCupom($event, cupomInput.value)"
+      placeholder="Digite seu cupom e aperte Enter"
+      class="coupon-input"
+    >
+  </div>
+</div>
+
+
